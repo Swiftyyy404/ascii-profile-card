@@ -30,17 +30,16 @@ OUT_PATH = os.environ.get("OUT_PATH", "assets/profile.svg")
 # Field list shown on the right, neofetch-style.
 # ---------------------------------------------------------------------------
 PROFILE_FIELDS = [
-    ("Role", "informatics student"),
-    ("Focus", "junior web developer & cybersecurity enthusiast"),
-    ("Stack.Frontend", "html, css, javascript"),
-    ("Stack.Backend", "php, laravel, codeigniter"),
-    ("Stack.Scripting", "python"),
-    ("Stack.Database", "mysql"),
-    ("Stack.Security", "burp suite"),
-    ("Environment", "linux, git, github, vscode"),
-    ("Interests", "cybersecurity"),
+    ("Name", "Mohamed Alaa Elewainy"),
+    ("Role", "4th-year CSE student"),
+    ("University", "German University in Cairo"),
+    ("Focus", "cyber security, cloud, hardware design"),
+    ("Lang.Core", "c#, java, c++, python"),
+    ("Lang.Web", "javascript"),
+    ("Lang.Functional", "haskell"),
+    ("Frameworks", "javafx, unity"),
     ("Contact.GitHub", f"github.com/{LOGIN}"),
-    ("Contact.Telegram", "t.me/pangeran1337"),
+    ("Contact.LinkedIn", "in/mohamed-alaa-903296361"),
 ]
 
 # ---- Kali color scheme -----------------------------------------------------
@@ -55,9 +54,10 @@ PALETTE = ["#0b1120", "#e8384f", "#3ddc84", "#ffd166", "#4d8cff",
            "#b16cff", "#39e0d0", "#e8e8e8"]
 
 PROMPT_COMMANDS = [
-    "informatics student",
-    "junior web developer",
-    "cybersecurity enthusiast",
+    "cse student @ guc",
+    "cyber security enthusiast",
+    "cloud engineering",
+    "hardware design",
 ]
 PROMPT_TYPE_SPEED = 0.08
 PROMPT_DELETE_SPEED = 0.045

@@ -31,13 +31,14 @@ OUT_PATH = os.environ.get("OUT_PATH", "assets/profile.svg")
 # ---------------------------------------------------------------------------
 PROFILE_FIELDS = [
     ("Name", "Mohamed Alaa Elewainy"),
-    ("Role", "4th-year CSE student"),
-    ("University", "German University in Cairo"),
+    ("Role", "computer science & engineering student"),
+    ("University", "german university in cairo (4th year)"),
     ("Focus", "cyber security, cloud, hardware design"),
-    ("Lang.Core", "c#, java, c++, python"),
-    ("Lang.Web", "javascript"),
-    ("Lang.Functional", "haskell"),
-    ("Frameworks", "javafx, unity"),
+    ("Lang.Systems", "c, c++, rust"),
+    ("Lang.General", "java, c#, python"),
+    ("Lang.Web", "javascript, sql"),
+    ("Frameworks", "react, node.js, junit"),
+    ("Tools", "git, docker, mongodb"),
     ("Contact.GitHub", f"github.com/{LOGIN}"),
     ("Contact.LinkedIn", "in/mohamed-alaa-903296361"),
 ]
@@ -503,8 +504,6 @@ def main():
     fields = list(PROFILE_FIELDS)
     fields.extend([
         ("GitHub.Repos", stats["repos"]),
-        ("GitHub.Stars", stats["stars"]),
-        ("GitHub.Followers", stats["followers"]),
         ("GitHub.Languages", stats["top_languages"]),
         ('GitHub.Contributions', stats["contributions"])
     ])

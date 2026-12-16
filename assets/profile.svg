@@ -1,4 +1,4 @@
-<svg width="819" height="630" viewBox="0 0 819 630" xmlns="http://www.w3.org/2000/svg">
+<svg width="852" height="608" viewBox="0 0 852 608" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
       .art { font-family: 'Courier New', monospace; font-size: 12.3px; fill: #5dc9f2; white-space: pre; }
@@ -27,86 +27,85 @@
     </style>
     
       <clipPath id="promptClip0">
-        <rect x="79.0" y="558" width="153.0" height="20" class="promptClipRect0" />
+        <rect x="79.0" y="536" width="153.0" height="20" class="promptClipRect0" />
       </clipPath>
       <clipPath id="promptClip1">
-        <rect x="79.0" y="558" width="225.0" height="20" class="promptClipRect1" />
+        <rect x="79.0" y="536" width="225.0" height="20" class="promptClipRect1" />
       </clipPath>
       <clipPath id="promptClip2">
-        <rect x="79.0" y="558" width="153.0" height="20" class="promptClipRect2" />
+        <rect x="79.0" y="536" width="153.0" height="20" class="promptClipRect2" />
       </clipPath>
       <clipPath id="promptClip3">
-        <rect x="79.0" y="558" width="135.0" height="20" class="promptClipRect3" />
+        <rect x="79.0" y="536" width="135.0" height="20" class="promptClipRect3" />
       </clipPath>
   </defs>
   
-  <rect x="0" y="0" width="819" height="630" rx="10" fill="#0b1120" />
-  <path d="M0,10 a10,10 0 0 1 10,-10 h799 a10,10 0 0 1 10,10 v24 h-819 z"
+  <rect x="0" y="0" width="852" height="608" rx="10" fill="#0b1120" />
+  <path d="M0,10 a10,10 0 0 1 10,-10 h832 a10,10 0 0 1 10,10 v24 h-852 z"
         fill="#141c30" />
   <circle cx="24" cy="17" r="6" fill="#ff5f57" />
   <circle cx="46" cy="17" r="6" fill="#febc2e" />
   <circle cx="68" cy="17" r="6" fill="#28c840" />
-  <text x="410" y="22" text-anchor="middle" class="titletext">Swiftyyy404@github: ~</text>
-  <line x1="0" y1="34" x2="819" y2="34" stroke="#1f2740" stroke-width="1" />
+  <text x="426" y="22" text-anchor="middle" class="titletext">Swiftyyy404@github: ~</text>
+  <line x1="0" y1="34" x2="852" y2="34" stroke="#1f2740" stroke-width="1" />
 
   
-      <text x="34" y="134.0" class="art fadein" style="animation-delay:0.0s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      ....   +  . .          .   .....  </text>
-      <text x="34" y="149.0" class="art fadein" style="animation-delay:0.045s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      ....   +  .         . .........  +</text>
-      <text x="34" y="164.0" class="art fadein" style="animation-delay:0.09s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     .....     : .       . ........... +</text>
-      <text x="34" y="179.0" class="art fadein" style="animation-delay:0.135s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      ....     ......  ..............   </text>
-      <text x="34" y="194.0" class="art fadein" style="animation-delay:0.18s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        ..    . .....................  :</text>
-      <text x="34" y="209.0" class="art fadein" style="animation-delay:0.225s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     .    ........................     +</text>
-      <text x="34" y="224.0" class="art fadein" style="animation-delay:0.27s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  ......    ...    :............:       </text>
-      <text x="34" y="239.0" class="art fadein" style="animation-delay:0.315s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">............   ....       :::...        </text>
-      <text x="34" y="254.0" class="art fadein" style="animation-delay:0.36s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">...............     ..        ::::      </text>
-      <text x="34" y="269.0" class="art fadein" style="animation-delay:0.405s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.............. ..    . ...       ++++: +</text>
-      <text x="34" y="284.0" class="art fadein" style="animation-delay:0.45s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.................   .. . . ..:     +++++</text>
-      <text x="34" y="299.0" class="art fadein" style="animation-delay:0.495s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">....................  ..+    .        ++</text>
-      <text x="34" y="314.0" class="art fadein" style="animation-delay:0.54s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       ++ ....++    :+++</text>
-      <text x="34" y="329.0" class="art fadein" style="animation-delay:0.585s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       ++ :++++     :+++</text>
-      <text x="34" y="344.0" class="art fadein" style="animation-delay:0.63s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                         ..+++     +++++</text>
-      <text x="34" y="359.0" class="art fadein" style="animation-delay:0.675s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                        .. ..:      ++++</text>
-      <text x="34" y="374.0" class="art fadein" style="animation-delay:0.72s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       ++:.::        +++</text>
-      <text x="34" y="389.0" class="art fadein" style="animation-delay:0.765s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                       :: ..:        :++</text>
-      <text x="34" y="404.0" class="art fadein" style="animation-delay:0.81s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      ......:          +</text>
-      <text x="34" y="419.0" class="art fadein" style="animation-delay:0.855s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                      :.:        +++++++</text>
-      <text x="34" y="434.0" class="art fadein" style="animation-delay:0.9s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                            :     + ++++</text>
-      <text x="34" y="449.0" class="art fadein" style="animation-delay:0.945s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                             :       :: </text>
+      <text x="34" y="134.0" class="art fadein" style="animation-delay:0.0s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                        </text>
+      <text x="34" y="149.0" class="art fadein" style="animation-delay:0.045s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         ....:::++++++++:::....         </text>
+      <text x="34" y="164.0" class="art fadein" style="animation-delay:0.09s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    :#++########################++#:    </text>
+      <text x="34" y="179.0" class="art fadein" style="animation-delay:0.135s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    :#+##########################+#:    </text>
+      <text x="34" y="194.0" class="art fadein" style="animation-delay:0.18s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    .#+##########################+#.    </text>
+      <text x="34" y="209.0" class="art fadein" style="animation-delay:0.225s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     #++##########+:::##########++#     </text>
+      <text x="34" y="224.0" class="art fadein" style="animation-delay:0.27s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     :#+########:  ..  :########+#:     </text>
+      <text x="34" y="239.0" class="art fadein" style="animation-delay:0.315s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      #++######+  +##+  +######++#      </text>
+      <text x="34" y="254.0" class="art fadein" style="animation-delay:0.36s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      :#:####+#: .#++#: :#+####:#:      </text>
+      <text x="34" y="269.0" class="art fadein" style="animation-delay:0.405s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       +++#+###: .####: :###+#+++       </text>
+      <text x="34" y="284.0" class="art fadein" style="animation-delay:0.45s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       .#:+++:.   .  .   .:+++:#.       </text>
+      <text x="34" y="299.0" class="art fadein" style="animation-delay:0.495s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        :#:++      ::      ++:#:        </text>
+      <text x="34" y="314.0" class="art fadein" style="animation-delay:0.54s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         :+:+     .##.     +:+:         </text>
+      <text x="34" y="329.0" class="art fadein" style="animation-delay:0.585s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">          :+:      ##      :+:          </text>
+      <text x="34" y="344.0" class="art fadein" style="animation-delay:0.63s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           :+              +:           </text>
+      <text x="34" y="359.0" class="art fadein" style="animation-delay:0.675s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">            :+::+++::+++::+:            </text>
+      <text x="34" y="374.0" class="art fadein" style="animation-delay:0.72s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">             :+:++++++++:+:             </text>
+      <text x="34" y="389.0" class="art fadein" style="animation-delay:0.765s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">              :+::++++::+:              </text>
+      <text x="34" y="404.0" class="art fadein" style="animation-delay:0.81s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">               .+::++::+.               </text>
+      <text x="34" y="419.0" class="art fadein" style="animation-delay:0.855s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                 ::::::                 </text>
+      <text x="34" y="434.0" class="art fadein" style="animation-delay:0.9s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                  ::::                  </text>
+      <text x="34" y="449.0" class="art fadein" style="animation-delay:0.945s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                   ..                   </text>
 
   <text x="416.0" y="94" class="header fadein" style="animation-delay:0.35s">Swiftyyy404@github</text>
   <line x1="416.0" y1="104" x2="604.0" y2="104" class="rule" />
   
       <text x="416.0" y="134" class="fieldline typewriter" style="animation-delay:0.50s"><tspan class="label">Name:</tspan> <tspan class="value">Mohamed Alaa Elewainy</tspan></text>
-      <text x="416.0" y="156" class="fieldline typewriter" style="animation-delay:0.56s"><tspan class="label">Role:</tspan> <tspan class="value">4th-year CSE student</tspan></text>
-      <text x="416.0" y="178" class="fieldline typewriter" style="animation-delay:0.62s"><tspan class="label">University:</tspan> <tspan class="value">German University in Cairo</tspan></text>
+      <text x="416.0" y="156" class="fieldline typewriter" style="animation-delay:0.56s"><tspan class="label">Role:</tspan> <tspan class="value">computer science &amp; engineering student</tspan></text>
+      <text x="416.0" y="178" class="fieldline typewriter" style="animation-delay:0.62s"><tspan class="label">University:</tspan> <tspan class="value">german university in cairo (4th year)</tspan></text>
       <text x="416.0" y="200" class="fieldline typewriter" style="animation-delay:0.68s"><tspan class="label">Focus:</tspan> <tspan class="value">cyber security, cloud, hardware design</tspan></text>
-      <text x="416.0" y="222" class="fieldline typewriter" style="animation-delay:0.74s"><tspan class="label">Lang.Core:</tspan> <tspan class="value">c#, java, c++, python</tspan></text>
-      <text x="416.0" y="244" class="fieldline typewriter" style="animation-delay:0.80s"><tspan class="label">Lang.Web:</tspan> <tspan class="value">javascript</tspan></text>
-      <text x="416.0" y="266" class="fieldline typewriter" style="animation-delay:0.86s"><tspan class="label">Lang.Functional:</tspan> <tspan class="value">haskell</tspan></text>
-      <text x="416.0" y="288" class="fieldline typewriter" style="animation-delay:0.92s"><tspan class="label">Frameworks:</tspan> <tspan class="value">javafx, unity</tspan></text>
-      <text x="416.0" y="310" class="fieldline typewriter" style="animation-delay:0.98s"><tspan class="label">Contact.GitHub:</tspan> <tspan class="value">github.com/Swiftyyy404</tspan></text>
-      <text x="416.0" y="332" class="fieldline typewriter" style="animation-delay:1.04s"><tspan class="label">Contact.LinkedIn:</tspan> <tspan class="value">in/mohamed-alaa-903296361</tspan></text>
-      <text x="416.0" y="354" class="fieldline typewriter" style="animation-delay:1.10s"><tspan class="label">GitHub.Repos:</tspan> <tspan class="value">N/A</tspan></text>
-      <text x="416.0" y="376" class="fieldline typewriter" style="animation-delay:1.16s"><tspan class="label">GitHub.Stars:</tspan> <tspan class="value">N/A</tspan></text>
-      <text x="416.0" y="398" class="fieldline typewriter" style="animation-delay:1.22s"><tspan class="label">GitHub.Followers:</tspan> <tspan class="value">N/A</tspan></text>
-      <text x="416.0" y="420" class="fieldline typewriter" style="animation-delay:1.28s"><tspan class="label">GitHub.Languages:</tspan> <tspan class="value">N/A</tspan></text>
-      <text x="416.0" y="442" class="fieldline typewriter" style="animation-delay:1.34s"><tspan class="label">GitHub.Contributions:</tspan> <tspan class="value">N/A</tspan></text>
+      <text x="416.0" y="222" class="fieldline typewriter" style="animation-delay:0.74s"><tspan class="label">Lang.Systems:</tspan> <tspan class="value">c, c++, rust</tspan></text>
+      <text x="416.0" y="244" class="fieldline typewriter" style="animation-delay:0.80s"><tspan class="label">Lang.General:</tspan> <tspan class="value">java, c#, python</tspan></text>
+      <text x="416.0" y="266" class="fieldline typewriter" style="animation-delay:0.86s"><tspan class="label">Lang.Web:</tspan> <tspan class="value">javascript, sql</tspan></text>
+      <text x="416.0" y="288" class="fieldline typewriter" style="animation-delay:0.92s"><tspan class="label">Frameworks:</tspan> <tspan class="value">react, node.js, junit</tspan></text>
+      <text x="416.0" y="310" class="fieldline typewriter" style="animation-delay:0.98s"><tspan class="label">Tools:</tspan> <tspan class="value">git, docker, mongodb</tspan></text>
+      <text x="416.0" y="332" class="fieldline typewriter" style="animation-delay:1.04s"><tspan class="label">Contact.GitHub:</tspan> <tspan class="value">github.com/Swiftyyy404</tspan></text>
+      <text x="416.0" y="354" class="fieldline typewriter" style="animation-delay:1.10s"><tspan class="label">Contact.LinkedIn:</tspan> <tspan class="value">in/mohamed-alaa-903296361</tspan></text>
+      <text x="416.0" y="376" class="fieldline typewriter" style="animation-delay:1.16s"><tspan class="label">GitHub.Repos:</tspan> <tspan class="value">11</tspan></text>
+      <text x="416.0" y="398" class="fieldline typewriter" style="animation-delay:1.22s"><tspan class="label">GitHub.Languages:</tspan> <tspan class="value">JavaScript, C++</tspan></text>
+      <text x="416.0" y="420" class="fieldline typewriter" style="animation-delay:1.28s"><tspan class="label">GitHub.Contributions:</tspan> <tspan class="value">106</tspan></text>
   
-      <rect x="416.0" y="478.0" width="20" height="20" rx="3" fill="#0b1120" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.40s" />
-      <rect x="444.0" y="478.0" width="20" height="20" rx="3" fill="#e8384f" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.45s" />
-      <rect x="472.0" y="478.0" width="20" height="20" rx="3" fill="#3ddc84" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.50s" />
-      <rect x="500.0" y="478.0" width="20" height="20" rx="3" fill="#ffd166" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.55s" />
-      <rect x="528.0" y="478.0" width="20" height="20" rx="3" fill="#4d8cff" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.60s" />
-      <rect x="556.0" y="478.0" width="20" height="20" rx="3" fill="#b16cff" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.65s" />
-      <rect x="584.0" y="478.0" width="20" height="20" rx="3" fill="#39e0d0" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.70s" />
-      <rect x="612.0" y="478.0" width="20" height="20" rx="3" fill="#e8e8e8" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.75s" />
+      <rect x="416.0" y="456.0" width="20" height="20" rx="3" fill="#0b1120" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.34s" />
+      <rect x="444.0" y="456.0" width="20" height="20" rx="3" fill="#e8384f" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.39s" />
+      <rect x="472.0" y="456.0" width="20" height="20" rx="3" fill="#3ddc84" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.44s" />
+      <rect x="500.0" y="456.0" width="20" height="20" rx="3" fill="#ffd166" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.49s" />
+      <rect x="528.0" y="456.0" width="20" height="20" rx="3" fill="#4d8cff" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.54s" />
+      <rect x="556.0" y="456.0" width="20" height="20" rx="3" fill="#b16cff" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.59s" />
+      <rect x="584.0" y="456.0" width="20" height="20" rx="3" fill="#39e0d0" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.64s" />
+      <rect x="612.0" y="456.0" width="20" height="20" rx="3" fill="#e8e8e8" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.69s" />
 
-  <text x="34" y="548" class="prompt">┌──(Swiftyyy404@github-[~]</text>
-  <text x="34" y="572" class="prompt">└─$ </text>
+  <text x="34" y="526" class="prompt">┌──(Swiftyyy404@github-[~]</text>
+  <text x="34" y="550" class="prompt">└─$ </text>
   
-      <text x="79.0" y="572" class="promptcmd" clip-path="url(#promptClip0)" textLength="153.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">cse student @ guc</text>
-      <text x="79.0" y="572" class="promptcmd" clip-path="url(#promptClip1)" textLength="225.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">cyber security enthusiast</text>
-      <text x="79.0" y="572" class="promptcmd" clip-path="url(#promptClip2)" textLength="153.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">cloud engineering</text>
-      <text x="79.0" y="572" class="promptcmd" clip-path="url(#promptClip3)" textLength="135.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">hardware design</text>
-  <rect x="79.0" y="558.0" width="8" height="16" class="promptcursor" />
+      <text x="79.0" y="550" class="promptcmd" clip-path="url(#promptClip0)" textLength="153.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">cse student @ guc</text>
+      <text x="79.0" y="550" class="promptcmd" clip-path="url(#promptClip1)" textLength="225.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">cyber security enthusiast</text>
+      <text x="79.0" y="550" class="promptcmd" clip-path="url(#promptClip2)" textLength="153.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">cloud engineering</text>
+      <text x="79.0" y="550" class="promptcmd" clip-path="url(#promptClip3)" textLength="135.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">hardware design</text>
+  <rect x="79.0" y="536.0" width="8" height="16" class="promptcursor" />
 </svg>
